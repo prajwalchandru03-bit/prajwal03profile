@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO & Social Meta Tags -->
+  <title>Prajwal Chandru | AI &amp; ML Engineering Student</title>
+  <meta name="description"
+    content="Portfolio of Prajwal Chandru, B.E. Computer Science (AI &amp; ML) student at Sapthagiri NPS University, Bangalore. Explore AI/ML projects, hackathon achievements, technical skills, and resume." />
+  <meta name="keywords"
+    content="Prajwal Chandru, AI &amp; ML Student, Sapthagiri NPS University, Bangalore, Machine Learning, Python, Flask, Deepfake Detection, Portfolio" />
+  <meta name="author" content="Prajwal Chandru" />
+  <meta name="theme-color" content="#0b0d17" />
+
+  <!-- Open Graph / Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prajwal Chandru | AI &amp; ML Engineering Student" />
+  <meta property="og:description"
+    content="B.E. Computer Science (AI &amp; ML) student at Sapthagiri NPS University (Batch of 2028). Building practical AI/ML projects and competing in hackathons." />
+  <meta property="og:image" content="assets/photo.jpg" />
+
+  <!-- Inline SVG Favicon (Gemini-inspired sparkle) -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0d17'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234285f4'/%3E%3Cstop offset='50%25' stop-color='%239b72cb'/%3E%3Cstop offset='100%25' stop-color='%23d96570'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 10C33.8 23.2 40.8 30.2 54 32C40.8 33.8 33.8 40.8 32 54C30.2 40.8 23.2 33.8 10 32C23.2 30.2 30.2 23.2 32 10Z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#hero">Skip to main content</a>
+
+  <!-- Ambient Gemini-inspired background layer: floating gradient orbs + particle canvas -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="gradient-orb orb-blue"></div>
+    <div class="gradient-orb orb-purple"></div>
+    <div class="gradient-orb orb-pink"></div>
+    <canvas id="particle-canvas"></canvas>
+  </div>
+
+  <!-- Sticky Glass Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Prajwal Chandru Home">
+        <span class="sparkle-icon" aria-hidden="true">✦</span>
+        <span class="brand-text">Prajwal<span class="gradient-text">.ai</span></span>
+      </a>
+
+      <!-- Mobile menu toggle -->
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+        <a href="#about" class="nav-link" data-section="bento">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link nav-cta" data-section="contact">
+          <span aria-hidden="true">✦</span> Contact
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <!-- Left column: Name, typing role, intro, CTAs -->
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="sparkle-pulse" aria-hidden="true">✦</span>
+            <span>AI &amp; ML Engineering Student, Bangalore</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="gradient-text">Prajwal Chandru</span>
+          </h1>
+
+          <div class="typing-row" aria-live="polite">
+            <span class="typing-prefix" aria-hidden="true">✦</span>
+            <span id="typed-role" class="typed-text">AI &amp; ML Student</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-intro">
+            B.E. Computer Science (AI &amp; ML) student at Sapthagiri NPS University (batch of 2028),
+            focused on placement readiness. I enjoy building practical projects and taking part in hackathons.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span aria-hidden="true">✦</span>
+              <span>Contact me</span>
+            </a>
+            <a href="resume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer"
+              download="Prajwal_Chandru_Resume.pdf">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: Circular profile photo with rotating gradient ring & PC fallback -->
+        <div class="hero-visual reveal">
+          <div class="avatar-wrapper">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <div class="avatar-frame" id="avatar-frame">
+              <div class="avatar-fallback" aria-hidden="true">PC</div>
+              <img src="assets/photo.jpg" alt="Portrait of Prajwal Chandru" class="avatar-img" id="avatar-img"
+                width="320" height="320" decoding="async" />
+            </div>
+            <!-- Gemini-style floating sparkle accents around avatar -->
+            <span class="orbit-sparkle sparkle-top" aria-hidden="true">✦</span>
+            <span class="orbit-sparkle sparkle-bottom" aria-hidden="true">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BENTO GRID: ABOUT, SKILLS, PROJECTS & ACHIEVEMENTS
+         ========================================================= -->
+    <section id="bento" class="bento-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <span aria-hidden="true">✦</span> Overview &amp; Work
+          </span>
+          <h2 class="section-title">
+            <span class="gradient-text">About, Skills &amp; Projects</span>
+          </h2>
+          <p class="section-subtitle">
+            Combining core software engineering fundamentals with applied machine learning and rapid hackathon
+            prototyping.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- 1. ABOUT TILE (Large: spans 6 of 12 cols on desktop) -->
+          <article id="about" class="bento-tile tile-about reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">About Me</span>
+            </div>
+            <h3 class="tile-title">Building Practical AI &amp; Full-Stack Solutions</h3>
+            <p class="tile-text">
+              I am a B.E. Computer Science (AI &amp; ML) undergraduate at
+              <strong>Sapthagiri NPS University</strong> (Batch of 2028) based in Bangalore,
+              actively sharpening my problem-solving and engineering skills for placement readiness.
+              I enjoy turning ideas into working prototypes and collaborating in fast-paced hackathons.
+            </p>
+            <div class="about-stats" aria-label="Academic highlights">
+              <span class="about-stat">CGPA 7.7</span>
+              <span class="about-stat">12th: 90%</span>
+              <span class="about-stat">10th: 97%</span>
+            </div>
+            <div class="meta-pills">
+              <span class="meta-pill">🎓 Batch of 2028</span>
+              <span class="meta-pill">📍 Bangalore, India</span>
+              <span class="meta-pill">🚀 Placement Ready Focus</span>
+            </div>
+          </article>
+
+          <!-- 2. DEEPFAKE DETECTION PROJECT (Large featured tile: spans 6 cols & 2 rows on desktop) -->
+          <article id="projects" class="bento-tile tile-featured reveal">
+            <div class="tile-top-row">
+              <div class="tile-header">
+                <span class="tile-icon" aria-hidden="true">✦</span>
+                <span class="tile-label">Featured Project</span>
+              </div>
+              <span class="badge-top10">
+                <span aria-hidden="true">🏆</span> Top 10 · Hackathon 2026
+              </span>
+            </div>
+
+            <h3 class="tile-title tile-title-lg">
+              Multimodal Digital Forensics &amp; Deepfake Detection
+            </h3>
+
+            <p class="tile-text">
+              Engineered an AI-driven forensic detection pipeline capable of identifying manipulated
+              media across multiple modalities. Built as part of a <strong>4-member team</strong>,
+              where I worked directly on the machine learning model, helping our team place in the
+              <strong>Top 10 at a college-level hackathon in 2026</strong>.
+            </p>
+
+            <div class="project-highlights">
+              <div class="highlight-box">
+                <span class="highlight-value">4-Member</span>
+                <span class="highlight-key">Team Collaboration</span>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-value">Model Dev</span>
+                <span class="highlight-key">Core Contribution</span>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-value">Top 10</span>
+                <span class="highlight-key">College Hackathon '26</span>
+              </div>
+            </div>
+
+            <div class="tile-tags">
+              <span class="tag-chip">Machine Learning</span>
+              <span class="tag-chip">Digital Forensics</span>
+              <span class="tag-chip">Python</span>
+              <span class="tag-chip">Multimodal AI</span>
+            </div>
+
+            <div class="tile-footer">
+              <a href="https://lnkd.in/p/d6aK5T-B" class="tile-link-btn" target="_blank" rel="noopener noreferrer">
+                <span>Live Demo</span>
+                <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. SKILLS TILE (Wide tile: spans 6 of 12 cols on desktop) -->
+          <article id="skills" class="bento-tile tile-skills reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Technical Arsenal</span>
+            </div>
+            <h3 class="tile-title">Core Skills &amp; Technologies</h3>
+            <ul class="skills-list" aria-label="Technical skills">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">Data Structures &amp; Algorithms</li>
+              <li class="skill-chip">Flask</li>
+              <li class="skill-chip">SQLAlchemy</li>
+              <li class="skill-chip">MySQL</li>
+              <li class="skill-chip">Machine Learning</li>
+              <li class="skill-chip">Git &amp; GitHub</li>
+              <li class="skill-chip">Networking Basics</li>
+            </ul>
+          </article>
+
+          <!-- 4. FITGUIDE PROJECT TILE (4 of 12 cols on desktop) -->
+          <article class="bento-tile tile-fitguide reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Team Project</span>
+            </div>
+            <h3 class="tile-title">FitGuide</h3>
+            <p class="tile-text">
+              A collaborative team project focused on delivering structured, reliable exercise guidance
+              grounded in practical fitness principles rather than unverified social media influencer advice.
+            </p>
+            <div class="tile-tags">
+              <span class="tag-chip">Team Build</span>
+              <span class="tag-chip">Evidence-Based</span>
+              <span class="tag-chip">Web App</span>
+            </div>
+          </article>
+
+          <!-- 5. SAPTHAHACKS'26 TILE (4 of 12 cols on desktop) -->
+          <article class="bento-tile tile-hackathon reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Hackathon Experience</span>
+            </div>
+            <h3 class="tile-title">Sapthahacks&rsquo;26</h3>
+            <p class="tile-text">
+              Participated in <strong>Sapthahacks&rsquo;26</strong>, an intense 24-hour hackathon,
+              ideating, coding, and shipping functional solutions under tight time constraints alongside peers.
+            </p>
+            <div class="meta-pills">
+              <span class="meta-pill">⏱️ 24-Hour Sprint</span>
+              <span class="meta-pill">⚡ Rapid Prototyping</span>
+            </div>
+          </article>
+
+          <!-- 6. CERTIFICATIONS TILE (Expanded full-width tile in Bento Grid) -->
+          <article id="certifications" class="bento-tile tile-certs reveal">
+            <div class="tile-top-row">
+              <div class="tile-header">
+                <span class="tile-icon" aria-hidden="true">✦</span>
+                <span class="tile-label">Certifications &amp; Achievements</span>
+              </div>
+              <span class="meta-pill" id="cert-count-pill">3 Verified Credentials</span>
+            </div>
+            <h3 class="tile-title">Certificates &amp; Credentials</h3>
+            <div class="cert-grid" id="cert-grid" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION
+         ========================================================= -->
+    <section id="education" class="education-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <span aria-hidden="true">✦</span> Academic Milestones
+          </span>
+          <h2 class="section-title">
+            <span class="gradient-text">Education</span>
+          </h2>
+          <p class="section-subtitle">
+            Consistent academic foundation across computer science engineering and pre-university studies.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <!-- B.E. Computer Science (AI & ML) -->
+          <article class="bento-tile edu-card reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Undergraduate</span>
+            </div>
+            <h3 class="edu-degree">B.E. Computer Science (AI &amp; ML)</h3>
+            <p class="edu-institution">Sapthagiri NPS University · Batch of 2028</p>
+            <div class="edu-score-row">
+              <span class="edu-score gradient-text">7.7</span>
+              <span class="edu-scale">CGPA / 10</span>
+            </div>
+            <div class="edu-progress-track" role="progressbar" aria-label="B.E. CGPA 7.7 out of 10" aria-valuemin="0"
+              aria-valuemax="10" aria-valuenow="7.7">
+              <div class="edu-progress-fill" data-progress="77"></div>
+            </div>
+          </article>
+
+          <!-- 12th (Class XII) -->
+          <article class="bento-tile edu-card reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Higher Secondary</span>
+            </div>
+            <h3 class="edu-degree">12th (Class XII)</h3>
+            <div class="edu-score-row">
+              <span class="edu-score gradient-text">90%</span>
+              <span class="edu-scale">Score / 100%</span>
+            </div>
+            <div class="edu-progress-track" role="progressbar" aria-label="Class XII score 90 percent" aria-valuemin="0"
+              aria-valuemax="100" aria-valuenow="90">
+              <div class="edu-progress-fill" data-progress="90"></div>
+            </div>
+          </article>
+
+          <!-- 10th (Class X) -->
+          <article class="bento-tile edu-card reveal">
+            <div class="tile-header">
+              <span class="tile-icon" aria-hidden="true">✦</span>
+              <span class="tile-label">Secondary</span>
+            </div>
+            <h3 class="edu-degree">10th (Class X)</h3>
+            <div class="edu-score-row">
+              <span class="edu-score gradient-text">97%</span>
+              <span class="edu-scale">Score / 100%</span>
+            </div>
+            <div class="edu-progress-track" role="progressbar" aria-label="Class X score 97 percent" aria-valuemin="0"
+              aria-valuemax="100" aria-valuenow="97">
+              <div class="edu-progress-fill" data-progress="97"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="contact-card bento-tile reveal">
+          <div class="contact-header">
+            <span class="section-eyebrow">
+              <span aria-hidden="true">✦</span> Get In Touch
+            </span>
+            <h2 class="section-title">
+              <span class="gradient-text">Let&rsquo;s Connect</span>
+            </h2>
+            <p class="section-subtitle">
+              Open to internships, collaborative AI/ML projects, hackathons, and software engineering opportunities.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Email -->
+            <a href="mailto:prajwalchandru03@gmail.com" class="contact-item"
+              aria-label="Send email to prajwalchandru03@gmail.com">
+              <span class="contact-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <span class="contact-meta">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">prajwalchandru03@gmail.com</span>
+              </span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/prajwal-chandru-9a0b59385" class="contact-item" target="_blank"
+              rel="noopener noreferrer" aria-label="Visit Prajwal Chandru on LinkedIn">
+              <span class="contact-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </span>
+              <span class="contact-meta">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/prajwal-chandru-9a0b59385</span>
+              </span>
+            </a>
+
+            <!-- GitHub (full width below Email & LinkedIn on tablet/desktop) -->
+            <a href="https://github.com/prajwalchandru03-bit" class="contact-item contact-item-wide" target="_blank"
+              rel="noopener noreferrer" aria-label="Visit Prajwal Chandru on GitHub">
+              <span class="contact-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </span>
+              <span class="contact-meta">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/prajwalchandru03-bit</span>
+              </span>
+            </a>
+          </div>
+
+          <!-- Send a message (Netlify Forms) -->
+          <div class="contact-form-wrap">
+            <div class="contact-form-header">
+              <h3 class="contact-form-title">
+                <span class="tile-icon" aria-hidden="true">✦</span>
+                <span>Send a message</span>
+              </h3>
+              <p class="contact-form-subtitle">
+                Have a question, project idea, or internship opportunity? Drop a note directly below.
+              </p>
+            </div>
+
+            <form
+              id="contact-form"
+              class="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              novalidate
+            >
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="honeypot-field" hidden>
+                <label>Don&rsquo;t fill this out if you&rsquo;re human: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="first-name" class="form-label">
+                    First Name <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    class="form-input"
+                    placeholder="Jane"
+                    autocomplete="given-name"
+                    required
+                    aria-describedby="first-name-error"
+                  />
+                  <span class="field-error" id="first-name-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="last-name" class="form-label">
+                    Last Name <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    class="form-input"
+                    placeholder="Doe"
+                    autocomplete="family-name"
+                    required
+                    aria-describedby="last-name-error"
+                  />
+                  <span class="field-error" id="last-name-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="email" class="form-label">
+                  Email address <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="message" class="form-label">
+                  Message <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-input form-textarea"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <span class="field-error" id="message-error" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary form-submit" id="contact-submit">
+                  <span aria-hidden="true">✦</span>
+                  <span class="submit-label">Submit Inquiry</span>
+                </button>
+                <p class="direct-email-note">
+                  Direct email:
+                  <a href="mailto:prajwalchandru03@gmail.com" class="direct-email-link">
+                    prajwalchandru03@gmail.com
+                  </a>
+                </p>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <span class="sparkle-icon" aria-hidden="true">✦</span>
+        Built by <span class="gradient-text">Prajwal Chandru</span> · Bangalore
+      </p>
+      <p class="footer-note">B.E. CSE (AI &amp; ML) &rsquo;28 · Sapthagiri NPS University</p>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal (in-page viewer with prev/next, zoom & focus trap) -->
+  <div class="lightbox" id="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog" id="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close certificate preview">
+        <span aria-hidden="true">&times;</span>
+      </button>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous certificate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <div class="lightbox-media" id="lightbox-media">
+          <img id="lightbox-img" src="" alt="" title="Click to zoom" />
+        </div>
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next certificate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-footer">
+        <div class="lightbox-caption">
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+          <p id="lightbox-meta" class="lightbox-meta"></p>
+        </div>
+
+        <div class="lightbox-controls">
+          <div class="lightbox-mobile-nav">
+            <button type="button" class="lightbox-nav-sm" id="lightbox-prev-mobile" aria-label="Previous certificate">
+              &#8592;
+            </button>
+            <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+            <button type="button" class="lightbox-nav-sm" id="lightbox-next-mobile" aria-label="Next certificate">
+              &#8594;
+            </button>
+          </div>
+
+          <a href="#" class="cert-btn cert-btn-view lightbox-download" id="lightbox-download" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
